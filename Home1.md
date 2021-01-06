@@ -1,4 +1,4 @@
-import google.auth
+`import google.auth
 from google.cloud import bigquery
 import time
 from pprint import pprint
@@ -74,4 +74,4 @@ process_data = PythonOperator(
       dag=dag
       )
 
-get_data >> process_data
+get_data >> process_data`
